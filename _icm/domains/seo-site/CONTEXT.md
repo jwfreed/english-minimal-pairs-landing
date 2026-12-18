@@ -28,3 +28,6 @@ This file is the short map for routine work.
 
 ## Off-limits without Jon
 - `npm run deploy`, `CNAME`, GitHub Pages settings
+
+## Local rule files (auto-loaded by Claude; Codex: read the one for the folder you touch)
+- `content/locales/AGENTS.md` — generated homepages, route registration, canonical/hreflang, exercise claims
