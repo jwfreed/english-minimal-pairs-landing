@@ -8,3 +8,6 @@
 3–5 acceptance criteria written under it. If the request spans domains, split it.
 
 **Stop when:** the row exists. Do not start planning.
+
+## Check
+The owner confirms the [board row](../../board.md) has one domain, a tier and testable acceptance criteria.

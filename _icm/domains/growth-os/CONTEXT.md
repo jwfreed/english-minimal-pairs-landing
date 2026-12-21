@@ -9,4 +9,4 @@
 - Claude (has the Google Drive/Sheets connectors). Codex reviews script diffs.
 
 ## Key files
-- TODO: Apps Script project location / exported .gs files if kept in repo
+- Use the task’s explicit script export or diff. Stop if the project or target tab cannot be identified. Record the reviewed revision and tab on the board.

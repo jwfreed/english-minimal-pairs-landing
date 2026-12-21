@@ -7,3 +7,6 @@ domain CONTEXT.md. Do not load the wider repo.
 
 **Output:** `reviews/<id>-<plan|diff>.md` from the template.
 Verdict + max 5 findings with file:line.
+
+## Check
+Use the [review template](../../reviews/TEMPLATE.md). Only a ship verdict advances the reviewed revision. Return fix to build and rethink to planning.

@@ -10,3 +10,6 @@ risks, test plan, rollback.
 
 **Gate:** T3 plans go to the other agent for review (PROTOCOL.md §3).
 **Stop when:** the plan is written and, if needed, reviewed.
+
+## Check
+The owner checks scope, rollback and tests against the row. Stop until any [required plan review](../../PROTOCOL.md) passes.

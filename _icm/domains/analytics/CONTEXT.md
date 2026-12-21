@@ -14,3 +14,8 @@
 ## Rules
 - Read-only. Any change to filters, events or property settings is Jon's call.
 - When comparing periods, flag any window that crosses Aug 20 2026.
+
+## Inputs
+- Reference — `../../../docs/analytics-and-attribution.md`
+
+For web event definitions inspect `src/funnel-tracking.js`. Include the property, window and event names in the handoff.

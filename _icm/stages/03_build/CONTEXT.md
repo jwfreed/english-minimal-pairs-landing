@@ -11,3 +11,6 @@
 - Run the domain's checks (see domain CONTEXT.md) before calling it done.
 
 **Output:** a commit or branch, and a 5-line summary on the board row.
+
+## Check
+The owner confirms the domain checks passed for this diff and records the evidence on the [board](../../board.md). Route required reviews before shipping.

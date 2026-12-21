@@ -1,5 +1,7 @@
 # Router — english-minimal-pairs-landing (getsoundwise.co). Read this first.
 
+[Workflow checks](../CONTEXT.md) · [Current work](board.md)
+
 ## Step 1: pick ONE stage
 
 | The task is…                                   | Stage folder          |
