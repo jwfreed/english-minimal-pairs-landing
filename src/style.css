@@ -2743,6 +2743,43 @@ html[dir="rtl"] .seo-content td {
   white-space: normal;
 }
 
+/* App Store QR: for a learner at a computer who would install on another device.
+   Shown by input capability, not device name, so a tablet with an attached
+   trackpad also sees it. */
+.store-qr {
+  display: none;
+}
+
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .store-qr {
+    align-items: center;
+    display: flex;
+    gap: 1.25rem;
+    margin: 1.75rem 0 0;
+    text-align: start;
+  }
+
+  .store-qr img {
+    background: white;
+    border-radius: var(--radius-sm);
+    flex: none;
+    height: 148px;
+    width: 148px;
+  }
+
+  .store-qr figcaption {
+    color: white;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 17rem;
+  }
+
+  .final-cta .store-qr {
+    justify-content: center;
+    margin: 0 0 2rem;
+  }
+}
+
 .preferred-source-note {
   align-items: center;
   border-top: 1px solid var(--border-light);
