@@ -5,8 +5,8 @@
 | ICM-003 | Map key files into domains/seo-site/CONTEXT.md | 01_intake | seo-site | claude | T1 | done 2026-12-17 |
 | ICM-004 | Review ICM-003 map against the repo; fix gaps (max 20 entries) | 04_review | seo-site | codex | T1 | open |
 | ICM-005 | Check ICM routes and stage gates across both repos. Scope includes _icm contracts, path existence and package scripts | 04_review | seo-site | codex | T1 | checked 2026-12-20 |
-| ICM-006 | Desktop QR option beside existing App Store CTAs (owner assignment 2027-01-01, workstream A) | 04_review | seo-site | claude | T3 | built `a5132ac`; checks pass; waiting for Codex diff review |
-| ICM-007 | Search snippet changes on selected English contrast pages (owner assignment 2027-01-01, workstream B) | 04_review | seo-site | claude | T3 | built `5a9be10`; checks pass; waiting for Codex diff review |
+| ICM-006 | Desktop QR option beside existing App Store CTAs (owner assignment 2027-01-01, workstream A) | 05_ship | seo-site | claude | T3 | ready for Jon; built `a5132ac`; diff review: ship (2027-01-02); physical iPhone scan outstanding |
+| ICM-007 | Search snippet changes on selected English contrast pages (owner assignment 2027-01-01, workstream B) | 05_ship | seo-site | claude | T3 | ready for Jon; built `5a9be10`; diff review: ship (2027-01-02) |
 | ICM-008 | `/th/english-ear-training/` App Store links use provider token `127297995`; every other campaign link uses `128210308`. Confirm which is right, then fix the page | 01_intake | seo-site | unassigned | T1 | open; found during ICM-006, not changed |
 
 Acceptance, ICM-006: one working QR per eligible desktop page; App Store links and events unchanged; QR decodes to one approved URL; hidden on phones and touch tablets; frozen routes untouched.
