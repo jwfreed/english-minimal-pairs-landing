@@ -1188,7 +1188,7 @@ entry in `docs/analytics-and-attribution.md`.
 
 Owner-assigned. Deployed 2027-01-02T02:31Z (merge `56e0959`, PR 2, build commit
 `a5132ac`). The owner confirmed a physical iPhone scan before the merge.
-First full day: 2027-01-03. Days 1–28: 2027-01-03 to 01-30. Days 29–56: 2027-01-31 to 02-26.
+First full day: 2027-01-03. Days 1–28: 2027-01-03 to 01-30. Days 29–56: 2027-01-31 to 02-27.
 Baseline: 2026-12-05 to 2027-01-01.
  Event meanings and limits are in the "Desktop App
 Store QR" section of `docs/analytics-and-attribution.md`.

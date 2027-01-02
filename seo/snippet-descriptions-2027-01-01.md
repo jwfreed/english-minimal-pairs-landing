@@ -2,7 +2,7 @@
 
 A prospective observational change, not a controlled test. Deployed
 2027-01-02T02:31Z (merge `56e0959`, PR 2, build commit `5a9be10`). Recrawl date: not known.
-First full day: 2027-01-03. Days 1–28: 2027-01-03 to 01-30. Days 29–56: 2027-01-31 to 02-26.
+First full day: 2027-01-03. Days 1–28: 2027-01-03 to 01-30. Days 29–56: 2027-01-31 to 02-27.
 Baseline: 2026-12-05 to 2027-01-01.
 
 ## What changes
