@@ -1186,8 +1186,11 @@ entry in `docs/analytics-and-attribution.md`.
 
 ### E2. Desktop QR release plan (ICM-006, 2027-01-01)
 
-Owner-assigned. Built on `claude/project-thread-6zou5y`; not merged or deployed.
-Deploy date (UTC): not deployed. Event meanings and limits are in the "Desktop App
+Owner-assigned. Deployed 2027-01-02T02:31Z (merge `56e0959`, PR 2, build commit
+`a5132ac`). The owner confirmed a physical iPhone scan before the merge.
+First full day: 2027-01-03. Days 1–28: 2027-01-03 to 01-30. Days 29–56: 2027-01-31 to 02-27.
+Baseline: 2026-12-05 to 2027-01-01.
+ Event meanings and limits are in the "Desktop App
 Store QR" section of `docs/analytics-and-attribution.md`.
 
 - **Baseline, 2026-12-02 to 12-29:** 31 `app_store_click` events, 20 on desktop,
