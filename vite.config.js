@@ -6,6 +6,7 @@ import { applyContentVariantHtml } from './src/analytics-content-variants.js'
 import { alignSeoPageCtaHtml } from './src/seo-capability-cta.js'
 import { renderSeoContrastJourneyHtml } from './src/seo-contrast-journey.js'
 import { applyAppleCampaignLinksHtml } from './src/apple-campaign-links.js'
+import { applyAppStoreQrHtml } from './src/app-store-qr.js'
 import { SEO_PAGE_SLUGS } from './src/seo-page-routes.js'
 
 const legalLocales = [
@@ -225,6 +226,18 @@ function applyAppleCampaignLinks() {
   }
 }
 
+function addAppStoreQr() {
+  return {
+    name: 'add-app-store-qr',
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html, context) {
+        return applyAppStoreQrHtml({ html, pathname: context.path })
+      },
+    },
+  }
+}
+
 function addPreferredSourceButton() {
   return {
     name: 'add-preferred-source-button',
@@ -266,6 +279,7 @@ export default defineConfig({
     renderSeoContrastJourneys(),
     alignSeoCapabilityCtas(),
     applyAppleCampaignLinks(),
+    addAppStoreQr(),
     addPreferredSourceButton(),
     preservePublicHtmlRoutes(),
   ],

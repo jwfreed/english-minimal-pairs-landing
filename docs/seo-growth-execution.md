@@ -1184,6 +1184,26 @@ T-4 changes a tracking parameter (`content_variant` stops being sent on two
 pages) and edits validators and tests. It needs explicit approval and its own
 entry in `docs/analytics-and-attribution.md`.
 
+### E2. Desktop QR release plan (ICM-006, 2027-01-01)
+
+Owner-assigned. Built on `claude/project-thread-6zou5y`; not merged or deployed.
+Deploy date (UTC): not deployed. Event meanings and limits are in the "Desktop App
+Store QR" section of `docs/analytics-and-attribution.md`.
+
+- **Baseline, 2026-12-02 to 12-29:** 31 `app_store_click` events, 20 on desktop,
+  5 of those on the excluded experiment routes.
+- **Day 7:** check only that the code displays and opens the right listing.
+- **Days 1–28 and 29–56, each against the 28 days before release:**
+  `app_store_click` sessions per eligible desktop session, by page and locale;
+  eligible desktop sessions; `web-qr` first-time downloads if Apple reports them;
+  total first-time downloads.
+- **Read together:** fewer desktop clicks may mean learners scanned instead.
+- **Keep** if nothing breaks and total acquisition is steady. **Investigate** if
+  desktop click rate falls 30% or more and total first-time downloads also fall.
+  **Revert** for a wrong destination, a changed event or a broken layout.
+- Counts are small. A few downloads either way prove nothing.
+- **Rollback:** `git revert` the ICM-006 build commit. ICM-007 is independent.
+
 ### F. Weekly operating scorecard
 
 Source: GA4 Data API (`.seo-god/ga4-report.py` credentials), ISO weeks,

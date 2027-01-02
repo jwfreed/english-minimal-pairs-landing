@@ -383,6 +383,43 @@ same measurement context; they do not send a second conversion event.
 `soundwise:demo_completed` or `soundwise:challenge_completed`. Visibility, scrolling, and elapsed time
 must not set this value. Validators reject checked-in `data-cta-position` values outside the allowlist.
 
+#### Desktop App Store QR
+
+Eligible pages show one QR code under the main lower App Store button. It
+appears only at 768 px and wider when the primary input is a mouse or trackpad.
+Touch-only tablets do not see it. A tablet whose browser reports an attached
+trackpad as the primary input does see it; that exception is accepted because
+the button above still works.
+
+Every placement encodes one URL, `APP_STORE_QR_URL` in `src/app-store-qr.js`,
+with the Apple campaign token `web-qr`. Button campaigns are unchanged. The five
+open `conversion_serp_cta_v1` routes, the 404 page, support and legal pages have
+no QR.
+
+Keep these separate when reporting:
+
+| Stage | Measured? |
+| --- | --- |
+| QR visible on screen | No event. Eligible desktop sessions are only an upper bound. |
+| QR control used | Not applicable; there is no control. |
+| App Store button click | `app_store_click`, unchanged. The QR is not a link and never sends it. |
+| Scan or App Store visit | Not observable from the website. |
+| First-time download | App Store Connect, campaign `web-qr`, credited within 24 hours. |
+
+Apple [withholds a campaign](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/)
+until at least five people have downloaded for the first time. Missing data means
+unreported. It does not mean zero downloads, and it does not show that the
+placement is poor. The single token gives no page or locale breakdown.
+
+To change the URL, regenerate the image outside the repository, decode it with a
+separate decoder, then update the hash and URL in `scripts/app-store-qr.test.mjs`:
+
+```bash
+# in an empty folder outside the repository
+npm init -y && npm install qrcode@1.5.4
+node -e "require('qrcode').toString(process.argv[1],{type:'svg',errorCorrectionLevel:'M',margin:4,color:{dark:'#000000',light:'#ffffff'}}).then(s=>require('fs').writeFileSync('app-store-qr.svg',s))" "$URL"
+```
+
 #### Completed Exercise Summary CTA Experiment
 
 The `exercise-summary` App Store CTA appears only after the shared exercise engine dispatches a
